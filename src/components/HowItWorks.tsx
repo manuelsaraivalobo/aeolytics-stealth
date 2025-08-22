@@ -25,7 +25,7 @@ const HowItWorks = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            How <span className="text-[#ffa500]">AEOLytics</span> Works
+            How <span className="text-[#5271ff]">AEOLytics</span> Works
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Transform your AI visibility with our simple 3-step process.
@@ -42,7 +42,7 @@ const HowItWorks = () => {
               
               <div className="relative bg-white rounded-xl p-6 border border-gray-100 hover:shadow-md transition-all duration-300">
                 {/* Step Number */}
-                <div className="absolute -top-3 -left-3 w-6 h-6 bg-[#ffa500] rounded-full flex items-center justify-center text-white font-bold text-sm">
+                <div className="absolute -top-3 -left-3 w-6 h-6 bg-[#5271ff] rounded-full flex items-center justify-center text-white font-bold text-sm">
                   {index + 1}
                 </div>
                 

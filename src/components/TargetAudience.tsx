@@ -47,7 +47,7 @@ const TargetAudience = () => {
               key={index}
               className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-8 border border-gray-100 hover:border-[#5271ff]/20 hover:shadow-lg transition-all duration-300 group"
             >
-              <div className="w-16 h-16 bg-gradient-to-r from-[#5271ff] to-[#ffa500] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <div className="w-16 h-16 bg-gradient-to-r from-[#5271ff] to-[#5271ff] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <audience.icon className="w-8 h-8 text-white" />
               </div>
               

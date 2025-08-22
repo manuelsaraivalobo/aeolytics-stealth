@@ -7,21 +7,21 @@ const Hero = () => {
     <section className="relative min-h-screen bg-gradient-to-br from-blue-50 via-white to-orange-50 pt-20 pb-16 overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-grid-pattern opacity-5"></div>
-      <div className="absolute top-1/4 right-1/4 w-72 h-72 bg-gradient-to-r from-[#5271ff]/20 to-[#ffa500]/20 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-1/4 left-1/4 w-96 h-96 bg-gradient-to-r from-[#ffa500]/10 to-[#5271ff]/10 rounded-full blur-3xl"></div>
+      <div className="absolute top-1/4 right-1/4 w-72 h-72 bg-gradient-to-r from-[#5271ff]/20 to-[#5271ff]/20 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-1/4 left-1/4 w-96 h-96 bg-gradient-to-r from-[#5271ff]/10 to-[#5271ff]/10 rounded-full blur-3xl"></div>
       
       <div className="container mx-auto px-6 relative z-10">
         <div className="flex flex-col items-center text-center max-w-5xl mx-auto">
           {/* Badge */}
           <div className="inline-flex items-center px-4 py-2 bg-white/80 backdrop-blur-sm border border-[#5271ff]/20 rounded-full text-sm font-medium text-[#5271ff] mb-8 animate-fade-in">
-            <span className="w-2 h-2 bg-[#ffa500] rounded-full mr-2 animate-pulse"></span>
+            <span className="w-2 h-2 bg-[#5271ff] rounded-full mr-2 animate-pulse"></span>
             AI Answer Engine Optimization Platform
           </div>
           
           {/* Main Headline */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 animate-fade-in">
             Monitor Your Brand in{" "}
-            <span className="text-[#ffa500]">
+            <span className="text-[#5271ff]">
               AI Overviews
             </span>
           </h1>
@@ -62,7 +62,7 @@ const Hero = () => {
               30+ AI platforms tracked
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-2 h-2 bg-[#ffa500] rounded-full"></div>
+              <div className="w-2 h-2 bg-[#5271ff] rounded-full"></div>
               SOC 2 compliant
             </div>
           </div>

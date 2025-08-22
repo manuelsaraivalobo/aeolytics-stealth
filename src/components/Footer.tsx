@@ -9,7 +9,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="md:col-span-1">
             <div className="flex items-center mb-6">
-              <div className="w-8 h-8 bg-gradient-to-r from-[#5271ff] to-[#ffa500] rounded-lg mr-3 flex items-center justify-center">
+              <div className="w-8 h-8 bg-gradient-to-r from-[#5271ff] to-[#5271ff] rounded-lg mr-3 flex items-center justify-center">
                 <span className="text-white font-bold text-sm">A</span>
               </div>
               <span className="text-xl font-bold">AEOLytics</span>

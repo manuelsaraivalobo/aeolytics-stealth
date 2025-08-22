@@ -20,7 +20,7 @@ const Dashboard = () => {
     },
     mentions: {
       label: "Brand Mentions",
-      color: "#ffa500",
+      color: "#5271ff",
     },
   };
 
@@ -66,7 +66,7 @@ const Dashboard = () => {
                   <div className="text-xs text-muted-foreground">Visibility</div>
                 </div>
                 <div className="bg-white rounded-lg p-4 border border-gray-200">
-                  <div className="text-2xl font-bold text-[#ffa500] mb-1">24</div>
+                  <div className="text-2xl font-bold text-[#5271ff] mb-1">24</div>
                   <div className="text-xs text-muted-foreground">Platforms</div>
                 </div>
                 <div className="bg-white rounded-lg p-4 border border-gray-200">

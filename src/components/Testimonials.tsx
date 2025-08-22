@@ -34,7 +34,7 @@ const Testimonials = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6">
-            Trusted by <span className="text-[#ffa500]">Marketing Leaders</span>
+            Trusted by <span className="text-[#5271ff]">Marketing Leaders</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             See how top brands are leveraging AEOLytics to dominate AI search results and protect their reputation.
@@ -50,7 +50,7 @@ const Testimonials = () => {
               {/* Rating Stars */}
               <div className="flex items-center mb-6">
                 {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 text-[#ffa500] fill-current" />
+                  <Star key={i} className="w-5 h-5 text-[#5271ff] fill-current" />
                 ))}
               </div>
               
