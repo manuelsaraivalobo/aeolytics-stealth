@@ -12,10 +12,11 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex items-center">
-            <div className="w-8 h-8 bg-[#5271ff] rounded-lg mr-3 flex items-center justify-center">
-              <span className="text-white font-bold text-sm">A</span>
-            </div>
-            <span className="text-xl font-bold text-foreground">AEO<span className="text-[#ffa500]">Lytics</span></span>
+            <img 
+              src="/lovable-uploads/a629ba63-2e2c-43fc-9fbf-741d8d73b930.png" 
+              alt="AEOLytics Logo" 
+              className="h-8 w-auto"
+            />
           </div>
           
           {/* Desktop Navigation */}
